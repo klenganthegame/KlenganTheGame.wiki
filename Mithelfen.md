@@ -1,4 +1,5 @@
-Grundsätzlich: Du musst mit Kritik umgehen können, einfach gegen andere schießen die dir weiterhelfen wollen, nur weil du nicht unbedingt einer Meinung bist, ist ein no-go. 
+_Grundsätzlich: Du musst mit Kritik umgehen können, einfach gegen andere schießen die dir weiterhelfen wollen, nur weil du nicht unbedingt einer Meinung bist, ist ein no-go._
+
 ---
 # Programmieren
 ## Godot

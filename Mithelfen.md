@@ -30,13 +30,14 @@ Es gibt bereits umfassende, kategorisierte Soundlibrarys an Effekten und Umgebun
 Individueller Soundtrack für Levels, der nach dem Intro gut (ohne Phasenprobleme) geloopt werden kann.
 Außerdem vielleicht noch ein kleines Main/Menu theme.
 
-## Austausch
+## Weitere Infos
+### Austausch
 Der Austausch von Ideen und arbeit wird mit Midi, Audio (24bit / 41khz) und Presets vorgenommen, damit die grundlegende Software (DAW) nicht im Wege steht.
 Letzte ist in meinem Fall übrigends Bitwig Studio 2.4.
 
 **Wichtig:** Ideen sollten auch bei der Community positive Resonanz zeigen, Kommunikation und Kritikfähigkeit ist hier wichtig.
 
-## Einbindung
+### Einbindung
 Im Falle von Godot ist einbinden von Sounds einfach, kurze Klänge sollten als .wav eingebunden werden, Musik eher komprimiert (Format ist noch unsicher).
 
 Für Leute mit musikalischer Erfahrung, jedoch ohne Kenntnis im digitalen Bereich gebe ich gerne eine kurze Einweisung ins Thema.

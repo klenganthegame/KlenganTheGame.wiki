@@ -1,4 +1,4 @@
-_Grundsätzlich: Du musst mit Kritik umgehen können, einfach gegen andere schießen die dir weiterhelfen wollen, nur weil du nicht unbedingt einer Meinung bist, ist ein no-go._
+_Grundsätzlich: Du musst mit Kritik umgehen können, einfach gegen andere schießen die dir weiterhelfen wollen, nur weil du nicht unbedingt einer Meinung bist, ist ein no-go. Außerdem solltest du deine Arbeit [dokumentieren](https://github.com/klenganthegame/KlenganTheGame/wiki/Dokumentation)_
 
 ---
 

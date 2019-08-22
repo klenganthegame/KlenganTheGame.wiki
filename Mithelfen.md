@@ -1,6 +1,7 @@
 _Grundsätzlich: Du musst mit Kritik umgehen können, einfach gegen andere schießen die dir weiterhelfen wollen, nur weil du nicht unbedingt einer Meinung bist, ist ein no-go._
 
 ---
+
 # Programmieren
 ## Godot
 Momentan eine native & web fähige Lösung mit [Godot](https://godotengine.org/) (Skriptsprache: GDScript).
@@ -13,11 +14,14 @@ Wenn du keine Ahnung hast was ein Versionsverwaltungssystem ist, dann schau dir 
 [Kompakt und Anschaulich](https://www.youtube.com/watch?v=A-4WltCTVms&list=PLe6EXFvnTV7-_41SpakZoTIYCgX4aMTdU)   
 [Deutsch und etwas länger](https://www.youtube.com/watch?v=EfU4o7U_xAk)
 
+---
+
 # Grafik
 
 Raum für notizen.
 
 ---
+
 # Musik
 ## SFX
 Es gibt bereits umfassende, kategorisierte Soundlibrarys an Effekten und Umgebungsgeräuschen, die lediglich minimal angepasst werden müssen. Der Fokus liegt somit (momentan) primär auf passender Musik. 

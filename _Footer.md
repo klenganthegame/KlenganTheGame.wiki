@@ -1,1 +1,1 @@
-© 2019 Klengan the Game
+© 2019-2020 Klengan the Game - Ein Community-Spiel. Von Stefans, für Stefans.

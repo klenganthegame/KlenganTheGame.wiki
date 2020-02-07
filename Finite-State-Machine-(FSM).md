@@ -25,17 +25,17 @@ Außerdem trägt es zur Modularität bei.
 nicht zurückgesetzt.
 
 # Methoden
-## `initialize_state_map()`:
+### `initialize_state_map()`:
 Hier gibt man mit Hilfe eines Dictionaries die States der FSM an. Dazu wird unter dem Namen des States eine Referenz auf die entsprechende Node gespeichert:
-initialize_state_map():
+> initialize_state_map():
 > states_map = {
 >   "idle" : $Idle,
 >   "move": $Move
 > }
 
 
-## `_change_state(_state_name)`
-* Die Funktion wechselt in einen neuen State oder mit "previous" in den vorherigen. Dabei werden die Funktionen `.exit()`  
+### `_change_state(_state_name)`
+Die Funktion wechselt in einen neuen State oder mit "previous" in den vorherigen. Dabei werden die Funktionen `.exit()`  
  und, falls der State neu ist `.enter()` aufgerufen.
 * `_state_name` : Der Name des neuen States. Er muss ein Schlüssel in `states_map` oder "previous" sein.
  

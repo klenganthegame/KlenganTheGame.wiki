@@ -9,7 +9,7 @@ Die FSM aktualisiert dann nur den State der gerade aktiv ist und der wiederum de
 Außerdem nutzen wir einen großen Teil des Codes aus folgendem Tutorial: https://www.youtube.com/watch?v=Ty4wZL7pDME]
 
 ## Wozu?
-Die FSM soll das Verhalten der Owner-Szene manipuliert werden.
+Die FSM soll das Verhalten der Owner-Szene manipulieren.
 Dazu werden einzelne Verhaltensweisen/Features isoliert und als eigener State realisiert (z.B. Springen, Idle, Attackieren,...).
 Das hat zur Folge, dass der Code kürzer und übersichtlicher wird und nicht ein einziger, riesiger Code-Klumpen entsteht.
 Außerdem trägt es zur Modularität bei. 

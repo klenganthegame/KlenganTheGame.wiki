@@ -1,4 +1,4 @@
-# Sometin
+# Beschreibung
 Ein State ist ein Zustand der FSM bzw. der Owners der FSM.
 Durch ihr wird ein Verhalten des Owners realisiert (z.B. Laufen, Springen, ...). 
 

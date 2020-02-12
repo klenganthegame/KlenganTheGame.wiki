@@ -21,11 +21,13 @@ In diesen Layern sucht der Body nach Kollisionen.
 
 
 # Unsere CollisionLayer
-## 1. world 
-Beinhaltet Böden und Kollisionen statischer Objekte im Level
-## 2. player
+## 1. floor
+Beinhaltet den Boden/die Böden des Levels
+## 2. object
+Beinhaltet alle Welt-Objekte (Objekte auf die man Springen kann (aber keine Böden sind)
+## 3. player
 Hier befindet sich nur Klengan
-## 3. interactable
+## 4. interactable
 Hier befinden sich alle Areas, mit denen Interagiert werden kann
-## 4. enemy
+## 5. enemy
 Hier befinden sich die Gegner

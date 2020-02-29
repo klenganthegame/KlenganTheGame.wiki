@@ -1,2 +1,31 @@
+# Code-Dokumentation
+
+### Scenes
+* [GameOver]() # TODO
+* [Menu]() # TODO
+* [Krebshilfe]() # TODO
+* [Credits]() # TODO
+
+### Interaktionen mit Objekten / Personen
+* [MessageBox]() # TODO
+* [Interactable]() # TODO
+
+### Klengan / Player
+* [FinalStateMachine]() #TODO
+
+### Gegner hinzufügen
 * [Fightable Object](https://github.com/klenganthegame/KlenganTheGame/wiki/Fightabale-Object)
 * [Attack](https://github.com/klenganthegame/KlenganTheGame/wiki/Attack)
+
+### LevelChanging
+* [Teleportation]()
+* [LevelChanger]() #TODO
+
+### Other Handler
+* [GlobalVars]() #TODO
+* [AudioHandler]() #TODO
+* [RumbleHandler]() #TODO
+* [SaveGameHandler]() #TODO
+
+### Constants
+* [ScenePaths]() #TODO

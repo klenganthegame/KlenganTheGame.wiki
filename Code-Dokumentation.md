@@ -18,7 +18,7 @@
 * [Attack](https://github.com/klenganthegame/KlenganTheGame/wiki/Attack)
 
 ### LevelChanging
-* [Teleportation]()
+* [Teleportation]() #TODO
 * [LevelChanger]() #TODO
 
 ### Other Handler

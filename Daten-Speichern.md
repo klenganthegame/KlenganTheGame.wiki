@@ -8,7 +8,7 @@ The `GameSaver` script has an object of the `Settings` class that represents the
 store the Data into the objects `settings` and `profile` then call the method `save_game()`
 
 # How to load the Data?
-call the method `load_game()` and the data will saved into the objects `settings` and `profile`
+call the method `load_game()` and the data will be saved into the objects `settings` and `profile`
 
 
 # Classes

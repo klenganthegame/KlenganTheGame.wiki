@@ -12,11 +12,11 @@ The Name of the scene should be like 'Level_<level_number>' and must be placed w
 e.g. the path to level 0 would be 'res://scenes/levels/0/Level_0.tscn'.
 
 ## Placement
-The position on which Klengan should be placed ititially should be at (0, -100) so taht the floor of the level is at position (0,0). 
-Everythoing else should be placed relative to that.
+The position on which Klengan should be placed ititially should be at (0, -100) so that the floor of the level is at position (0,0). 
+Everything else should be placed relative to that.
 
 ## Enemys/Interactables/Props
-All scenes (derived of Enemy.tscn/Interactable.tscn/Props) should be attached to it.
+All scenes (derived from Enemy.tscn/Interactable.tscn/Props) should be attached to it.
 
 ## Floors
 All Floors (LevelFloor.tscn) should be attached to it. You will also need to add collisions to the sides of the level so the player won't fall off.

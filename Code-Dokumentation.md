@@ -23,7 +23,7 @@
 
 ### Other Handler
 * [GlobalVars]() #TODO
-* [AudioHandler]() #TODO
+* [AudioHandler](https://github.com/klenganthegame/KlenganTheGame/wiki/Audio-Handling)
 * [RumbleHandler]() #TODO
 * [SaveGameHandler]() #TODO
 
